@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "507618298940",
+    "project_id": "club-connect-app-a5c51",
+    "storage_bucket": "club-connect-app-a5c51.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:507618298940:android:99016c563ba82888b54739",
+        "android_client_info": {
+          "package_name": "in.ac.wce.clubconnect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "507618298940-00femgbjb10hk4mubsdcaoftc85s5ihi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "in.ac.wce.clubconnect",
+            "certificate_hash": "7f920d88e9eed89a82410beea5494b689a117e43"
+          }
+        },
+        {
+          "client_id": "507618298940-7altui43vsgo6mb4hcc76srcdb7n4vg7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "in.ac.wce.clubconnect",
+            "certificate_hash": "7facbba68776bf208618c517fa74fa7bacc165f6"
+          }
+        },
+        {
+          "client_id": "507618298940-j2173uqae0u940daabqghl7moq32agls.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwJKQf4FeZTlRfV0oNH6ZhtefwPyXrtlE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "507618298940-j2173uqae0u940daabqghl7moq32agls.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "507618298940-vnqmlm68a6f1i904kk0a9iof4gnhrp2m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.clubConnectFlutter"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
